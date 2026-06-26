@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "777116520273",
+    "project_id": "triptracker-19e2e",
+    "storage_bucket": "triptracker-19e2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777116520273:android:26d7542048eba1c099cd70",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "777116520273-95caffrtsnrjfjj4b2jei287tlhra8b0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.my_app",
+            "certificate_hash": "3fa79272a864bc02512580367def4a68417dd4eb"
+          }
+        },
+        {
+          "client_id": "777116520273-9uc16dvtshrpgmjodo8rk0rco5gf7ot5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHWTVREOmYx413lZf7k76vI-yZWYTXnAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "777116520273-9uc16dvtshrpgmjodo8rk0rco5gf7ot5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
